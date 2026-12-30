@@ -15,6 +15,7 @@ https://raw.githubusercontent.com/elawuh/afterglow-plugins/main/repo.json
 | <img src="https://raw.githubusercontent.com/SnomPaw/Spotter/main/Spotter/images/icon.png" width="40" alt=""> | [Spotter](https://github.com/SnomPaw/Spotter) | Snom | 1.33.1 | See who is around you, and who targets you |
 | <img src="https://raw.githubusercontent.com/SnomPaw/SkinCensorSync/main/SkinCensorSync/images/icon.png" width="40" alt=""> | [Skin Censor Sync](https://github.com/SnomPaw/SkinCensorSync) | Snom &#38; Chocomisu | 1.1.4 | Censors your skin, for you and your pairs |
 | <img src="https://raw.githubusercontent.com/arikirino/Babel/main/assets/icon.png" width="40" alt=""> | [Babel](https://github.com/arikirino/Babel) | ari | 0.8.0 | Translate FFXIV chat locally or with an API key |
+| <img src="https://raw.githubusercontent.com/arikirino/CherryPie/master/CherryPie/Media/icon.png" width="40" alt=""> | [Cherry Pie](https://github.com/arikirino/CherryPie) | ari (forked from Tischel's TPie) | 1.7.4 | Customizable radial/grid hotbars with more QoL&#33; |
 <!-- /plugins -->
 
 Downloads come straight from each author. Report problems on the plugin's own page.
