@@ -17,7 +17,12 @@
   {
     "name": "Babel",
     "github": "arikirino/Babel",
-    "list": "https://raw.githubusercontent.com/arikirino/Noirons/main/repo.json"
+    "list": "https://raw.githubusercontent.com/arikirino/Babel/main/repo.json"
+  },
+  {
+    "name": "CherryPie",
+    "github": "arikirino/CherryPie",
+    "list": "https://raw.githubusercontent.com/arikirino/CherryPie/main/repo.json"
   }
   
 ]
