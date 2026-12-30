@@ -20,12 +20,18 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: node --test
-      - run: node update.mjs
-      - name: Save the list
+      # Someone can push while this runs. Then it starts again from what they pushed.
+      - name: Update the list
         run: |
-          git add repo.json README.md
-          git diff --cached --quiet && exit 0
           git config user.name "elawuh"
           git config user.email "374351217+elawuh@users.noreply.github.com"
-          git commit -m "Update the list"
-          git push
+          for try in 1 2 3; do
+            node update.mjs
+            git add repo.json README.md
+            git diff --cached --quiet && exit 0
+            git commit -m "Update the list"
+            git push && exit 0
+            git fetch origin main
+            git reset --hard origin/main
+          done
+          exit 1
