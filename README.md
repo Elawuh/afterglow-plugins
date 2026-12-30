@@ -13,6 +13,7 @@ https://raw.githubusercontent.com/elawuh/afterglow-plugins/main/repo.json
 |---|---|---|
 | [Murmur](https://github.com/elawuh/Murmur) | elawuh | A small chat window with tabs and popouts |
 | [Spotter](https://github.com/SnomPaw/Spotter) | Snom | See who is around you, and who targets you |
+| [Babel](https://github.com/arikirino/Babel) | ari | Translate FFXIV chat locally or with an API key |
 <!-- /plugins -->
 
 Downloads come straight from each author. Report problems on the plugin's own page.
