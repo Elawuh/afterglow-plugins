@@ -23,6 +23,10 @@
     "name": "CherryPie",
     "github": "arikirino/CherryPie",
     "list": "https://raw.githubusercontent.com/arikirino/CherryPie/master/repo.json"
+  },
+  {
+    "name": "IdlePocket",
+    "github": "Nainaiowo/IdlePocket",
+    "list": "https://raw.githubusercontent.com/Nainaiowo/IdlePocket/main/repo.json"
   }
-  
 ]
