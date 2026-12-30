@@ -9,6 +9,11 @@
     "github": "SnomPaw/Spotter",
     "list": "https://github.com/SnomPaw/Spotter/releases/latest/download/repo.json"
   },
+    {
+    "name": "SkinCensorSync",
+    "github": "SnomPaw/SkinCensorSync",
+    "list": "https://github.com/SnomPaw/SkinCensorSync/releases/latest/download/repo.json"
+  },
   {
     "name": "Babel",
     "github": "arikirino/Babel",
