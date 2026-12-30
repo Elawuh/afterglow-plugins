@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { refresh } from "./update.mjs";
+import { refresh, table } from "./update.mjs";
 
 const source = { name: "Lamp", github: "someone/Lamp", list: "https://example.com/lamp.json" };
 const zip = "https://github.com/someone/Lamp/releases/download/v2/latest.zip";
@@ -56,6 +56,25 @@ test("one broken list leaves the others alone, in order", async () => {
   const book = { ...old, Name: "Book", InternalName: "Book" };
   const { list } = await run(get, [old, book], [b, source]);
   assert.deepEqual(list.map(p => `${p.InternalName} ${p.AssemblyVersion}`), ["Book 1.0.0.0", "Lamp 2.0.0.0"]);
+});
+
+test("the readme lists what is in the list, and keeps the rest", () => {
+  const readme = "# Hi\n\n<!-- plugins -->\nold\n<!-- /plugins -->\n\nBye\n";
+  const now = table(readme, [lamp("1.0", { Author: "someone", Punchline: "Lights\nthe way." })], [source]);
+  assert.equal(
+    now,
+    "# Hi\n\n<!-- plugins -->\n| Plugin | By | |\n|---|---|---|\n| [Lamp](https://github.com/someone/Lamp) | someone | Lights the way |\n<!-- /plugins -->\n\nBye\n"
+  );
+  assert.equal(table(now, [], []).includes("Lamp"), false);
+  assert.equal(table("no table", [old], [source]), "no table");
+});
+
+test("what an author writes stays plain text in the readme", () => {
+  const mean = "a | b [x](https://bad.example) <img src=x> <!-- /plugins --> @someone https://bad.example";
+  const now = table("<!-- plugins --><!-- /plugins -->", [lamp("1.0", { Punchline: mean })], [source]);
+  const row = now.split("\n")[3];
+  assert.equal(row.split("|").length, 5);
+  assert.doesNotMatch(row.slice(row.indexOf("a &")), /[[\]<>@]|:\/\//);
 });
 
 test("a plugin taken off the sources leaves the list", async () => {

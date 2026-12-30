@@ -1,4 +1,4 @@
-// Builds repo.json from each author's own list. An entry that can't be used leaves the last good one in place.
+// Builds repo.json, and the table in the readme, from each author's own list. An entry that can't be used leaves the last good one in place.
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 
@@ -52,6 +52,26 @@ export async function refresh(sources, before, fetcher = get) {
   return { list: list.filter(Boolean), notes };
 }
 
+const [start, end] = ["<!-- plugins -->", "<!-- /plugins -->"];
+
+// What authors write about themselves is shown as plain text.
+const plain = text =>
+  String(text ?? "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, 150)
+    .replace(/[\\`*_[\]<>|~#&@!:]/g, c => `&#${c.charCodeAt()};`);
+
+export function table(readme, list, sources) {
+  const [from, to] = [readme.indexOf(start), readme.indexOf(end)];
+  if (from < 0 || to < from) return readme;
+  const rows = list.map(p => {
+    const { github } = sources.find(s => s.name === p.InternalName);
+    return `| [${plain(p.Name)}](https://github.com/${github}) | ${plain(p.Author)} | ${plain(p.Punchline).replace(/\.$/, "")} |`;
+  });
+  return readme.slice(0, from) + [start, "| Plugin | By | |", "|---|---|---|", ...rows, ""].join("\n") + readme.slice(to);
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const file = name => new URL(name, import.meta.url);
   const load = async name => JSON.parse(await readFile(file(name), "utf8"));
@@ -59,7 +79,10 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     if (e.code === "ENOENT") return [];
     throw e;
   });
-  const { list, notes } = await refresh(await load("sources.json"), before);
+  const sources = await load("sources.json");
+  const { list, notes } = await refresh(sources, before);
   await writeFile(file("repo.json"), JSON.stringify(list, null, 2) + "\n");
+  const readme = await readFile(file("README.md"), "utf8");
+  await writeFile(file("README.md"), table(readme, list, sources));
   console.log(notes.join("\n") || "Nothing new");
 }

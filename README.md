@@ -8,10 +8,12 @@ Add this in `/xlsettings` > Experimental > Custom Plugin Repositories, then inst
 https://raw.githubusercontent.com/elawuh/afterglow-plugins/main/repo.json
 ```
 
+<!-- plugins -->
 | Plugin | By | |
 |---|---|---|
-| [Murmur](https://github.com/elawuh/Murmur) | elawuh | Chat with tabs, popouts and emoji |
+| [Murmur](https://github.com/elawuh/Murmur) | elawuh | A small chat window with tabs and popouts |
 | [Spotter](https://github.com/SnomPaw/Spotter) | Snom | See who is around you, and who targets you |
+<!-- /plugins -->
 
 Downloads come straight from each author. Report problems on the plugin's own page.
 
@@ -36,8 +38,7 @@ For collaborators. The plugin needs its own public repo.json and a release with 
    - `github`: the owner and repo its downloads come from
    - `list`: the link people would otherwise add to Dalamud
 3. Commit to `main`. The updater starts by itself and takes about a minute.
-4. Check the run under [Actions](../../actions). A plugin that can't be used gets a yellow warning with the reason.
-5. Add it to the table above.
+4. Check the run under [Actions](../../actions). A plugin that can't be used gets a yellow warning with the reason. One that worked is in the table above.
 
 To remove a plugin, delete its block.
 
@@ -45,4 +46,4 @@ To remove a plugin, delete its block.
 
 New releases are picked up every hour. To do it now, open [Update](../../actions/workflows/update.yml) under Actions and click **Run workflow**.
 
-Don't edit repo.json, it is overwritten.
+Don't edit repo.json or the table, they are overwritten.
