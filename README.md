@@ -19,4 +19,30 @@ Already have one of them from its own link? That keeps working. A plugin updates
 
 ## Adding a plugin
 
-Add its internal name, GitHub repo and list to `sources.json`. The list is checked for updates every hour.
+For collaborators. The plugin needs its own public repo.json and a release with its zip, both on GitHub. Ask its author first if it isn't yours.
+
+1. Open [sources.json](sources.json) and click the pencil.
+2. Add a block at the end of the list, with a comma after the one before it:
+
+   ```json
+   {
+     "name": "MyPlugin",
+     "github": "me/MyPlugin",
+     "list": "https://raw.githubusercontent.com/me/MyPlugin/main/repo.json"
+   }
+   ```
+
+   - `name`: the `InternalName` in its repo.json, exactly as written there
+   - `github`: the owner and repo its downloads come from
+   - `list`: the link people would otherwise add to Dalamud
+3. Commit to `main`. The updater starts by itself and takes about a minute.
+4. Check the run under [Actions](../../actions). A plugin that can't be used gets a yellow warning with the reason.
+5. Add it to the table above.
+
+To remove a plugin, delete its block.
+
+## Updates
+
+New releases are picked up every hour. To do it now, open [Update](../../actions/workflows/update.yml) under Actions and click **Run workflow**.
+
+Don't edit repo.json, it is overwritten.
