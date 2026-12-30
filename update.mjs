@@ -72,11 +72,13 @@ function icon(plugin, github) {
 export function table(readme, list, sources) {
   const [from, to] = [readme.indexOf(start), readme.indexOf(end)];
   if (from < 0 || to < from) return readme;
+  // 1.2.0.0 is written 1.2.0.
+  const version = p => p.AssemblyVersion.replace(/^(\d+\.\d+\.\d+)\.0$/, "$1");
   const rows = list.map(p => {
     const { github } = sources.find(s => s.name === p.InternalName);
-    return `| ${icon(p, github)} | [${plain(p.Name)}](https://github.com/${github}) | ${plain(p.Author)} | ${plain(p.Punchline).replace(/\.$/, "")} |`;
+    return `| ${icon(p, github)} | [${plain(p.Name)}](https://github.com/${github}) | ${plain(p.Author)} | ${version(p)} | ${plain(p.Punchline).replace(/\.$/, "")} |`;
   });
-  return readme.slice(0, from) + [start, "| | Plugin | By | |", "|---|---|---|---|", ...rows, ""].join("\n") + readme.slice(to);
+  return readme.slice(0, from) + [start, "| | Plugin | By | Version | |", "|---|---|---|---|---|", ...rows, ""].join("\n") + readme.slice(to);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
