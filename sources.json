@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Murmur",
+    "github": "elawuh/Murmur",
+    "list": "https://raw.githubusercontent.com/elawuh/Murmur/main/repo.json"
+  },
+  {
+    "name": "Spotter",
+    "github": "SnomPaw/Spotter",
+    "list": "https://github.com/SnomPaw/Spotter/releases/latest/download/repo.json"
+  }
+]
