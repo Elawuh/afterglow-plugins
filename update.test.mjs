@@ -63,7 +63,7 @@ test("the readme lists what is in the list, and keeps the rest", () => {
   const now = table(readme, [lamp("1.0", { Author: "someone", Punchline: "Lights\nthe way." })], [source]);
   assert.equal(
     now,
-    "# Hi\n\n<!-- plugins -->\n| Plugin | By | |\n|---|---|---|\n| [Lamp](https://github.com/someone/Lamp) | someone | Lights the way |\n<!-- /plugins -->\n\nBye\n"
+    "# Hi\n\n<!-- plugins -->\n| | Plugin | By | |\n|---|---|---|---|\n|  | [Lamp](https://github.com/someone/Lamp) | someone | Lights the way |\n<!-- /plugins -->\n\nBye\n"
   );
   assert.equal(table(now, [], []).includes("Lamp"), false);
   assert.equal(table("no table", [old], [source]), "no table");
@@ -73,8 +73,19 @@ test("what an author writes stays plain text in the readme", () => {
   const mean = "a | b [x](https://bad.example) <img src=x> <!-- /plugins --> @someone https://bad.example";
   const now = table("<!-- plugins --><!-- /plugins -->", [lamp("1.0", { Punchline: mean })], [source]);
   const row = now.split("\n")[3];
-  assert.equal(row.split("|").length, 5);
+  assert.equal(row.split("|").length, 6);
   assert.doesNotMatch(row.slice(row.indexOf("a &")), /[[\]<>@]|:\/\//);
+});
+
+test("an icon is only shown from the author's own repo", () => {
+  const shown = IconUrl => /<img[^>]*>/.exec(table("<!-- plugins --><!-- /plugins -->", [lamp("1.0", { IconUrl })], [source]))?.[0];
+  const own = "https://raw.githubusercontent.com/someone/Lamp/main/icon.png";
+  assert.equal(shown(own), `<img src="${own}" width="40" alt="">`);
+  for (const url of [
+    undefined, "", "icon.png", "https://example.com/icon.png", "https://raw.githubusercontent.com/other/Lamp/main/icon.png",
+    "https://raw.githubusercontent.com/someone/Lamp/../../other/x/icon.png", own + '" onerror="x', own + "?a=1&b=2", own + " | x",
+  ])
+    assert.equal(shown(url), undefined, url);
 });
 
 test("a plugin taken off the sources leaves the list", async () => {

@@ -9,11 +9,11 @@ https://raw.githubusercontent.com/elawuh/afterglow-plugins/main/repo.json
 ```
 
 <!-- plugins -->
-| Plugin | By | |
-|---|---|---|
-| [Murmur](https://github.com/elawuh/Murmur) | elawuh | A small chat window with tabs and popouts |
-| [Spotter](https://github.com/SnomPaw/Spotter) | Snom | See who is around you, and who targets you |
-| [Babel](https://github.com/arikirino/Babel) | ari | Translate FFXIV chat locally or with an API key |
+| | Plugin | By | |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/elawuh/Murmur/main/Murmur/images/icon.png" width="40" alt=""> | [Murmur](https://github.com/elawuh/Murmur) | elawuh | A small chat window with tabs and popouts |
+| <img src="https://raw.githubusercontent.com/SnomPaw/Spotter/main/Spotter/images/icon.png" width="40" alt=""> | [Spotter](https://github.com/SnomPaw/Spotter) | Snom | See who is around you, and who targets you |
+| <img src="https://raw.githubusercontent.com/arikirino/Babel/main/assets/icon.png" width="40" alt=""> | [Babel](https://github.com/arikirino/Babel) | ari | Translate FFXIV chat locally or with an API key |
 <!-- /plugins -->
 
 Downloads come straight from each author. Report problems on the plugin's own page.
