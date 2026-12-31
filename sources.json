@@ -28,5 +28,10 @@
     "name": "IdlePocket",
     "github": "Nainaiowo/IdlePocket",
     "list": "https://raw.githubusercontent.com/Nainaiowo/IdlePocket/main/repo.json"
+  },
+  {
+    "name": "Swapperino",
+    "github": "arikirino/Swapperino",
+    "list": "https://raw.githubusercontent.com/arikirino/Swapperino/main/repo.json"
   }
 ]
