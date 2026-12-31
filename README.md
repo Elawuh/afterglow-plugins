@@ -14,10 +14,10 @@ https://raw.githubusercontent.com/elawuh/afterglow-plugins/main/repo.json
 | <img src="https://raw.githubusercontent.com/elawuh/Murmur/main/Murmur/images/icon.png" width="40" alt=""> | [Murmur](https://github.com/elawuh/Murmur) | elawuh | 0.4.0 | A small chat window with tabs and popouts |
 | <img src="https://raw.githubusercontent.com/SnomPaw/Spotter/main/Spotter/images/icon.png" width="40" alt=""> | [Spotter](https://github.com/SnomPaw/Spotter) | Snom | 1.33.1 | See who is around you, and who targets you |
 | <img src="https://raw.githubusercontent.com/SnomPaw/SkinCensorSync/main/SkinCensorSync/images/icon.png" width="40" alt=""> | [Skin Censor Sync](https://github.com/SnomPaw/SkinCensorSync) | Snom &#38; Chocomisu | 1.1.4 | Censors your skin, for you and your pairs |
-| <img src="https://raw.githubusercontent.com/arikirino/Babel/main/assets/icon.png" width="40" alt=""> | [Babel](https://github.com/arikirino/Babel) | ari | 0.11.0 | Chat and Party Finder translator for FFXIV |
+| <img src="https://raw.githubusercontent.com/arikirino/Babel/main/assets/icon.png" width="40" alt=""> | [Babel](https://github.com/arikirino/Babel) | ari | 0.12.4 | Chat and Party Finder translator for FFXIV |
 | <img src="https://raw.githubusercontent.com/arikirino/CherryPie/master/CherryPie/Media/icon.png" width="40" alt=""> | [Cherry Pie](https://github.com/arikirino/CherryPie) | ari (forked from Tischel's TPie) | 1.8.1 | Radial and grid hotbars for FFXIV |
 |  | [Idle Pocket](https://github.com/Nainaiowo/IdlePocket) | Chocomisu | 2.1.1 | Choose your poses and dances, and give them faces |
-|  | [Swapperino](https://github.com/arikirino/Swapperino) | ari | 0.1.3 | Swap all the gear or emotes in a Penumbra mod at once |
+| <img src="https://raw.githubusercontent.com/arikirino/Swapperino/main/assets/icon.png" width="40" alt=""> | [Swapperino](https://github.com/arikirino/Swapperino) | ari | 0.2.1 | Swap all the gear or emotes in a Penumbra mod at once |
 <!-- /plugins -->
 
 Downloads come straight from each author. Report problems on the plugin's own page.
