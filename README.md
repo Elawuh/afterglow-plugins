@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/elawuh/afterglow-plugins/main/repo.json
 | <img src="https://raw.githubusercontent.com/arikirino/Babel/main/assets/icon.png" width="40" alt=""> | [Babel](https://github.com/arikirino/Babel) | ari | 0.12.4 | Chat and Party Finder translator for FFXIV |
 | <img src="https://raw.githubusercontent.com/arikirino/CherryPie/master/CherryPie/Media/icon.png" width="40" alt=""> | [Cherry Pie](https://github.com/arikirino/CherryPie) | ari (forked from Tischel's TPie) | 1.8.1 | Radial and grid hotbars for FFXIV |
 |  | [Idle Pocket](https://github.com/Nainaiowo/IdlePocket) | Chocomisu | 2.1.1 | Choose your poses and dances, and give them faces |
-| <img src="https://raw.githubusercontent.com/arikirino/Swapperino/main/assets/icon.png" width="40" alt=""> | [Swapperino](https://github.com/arikirino/Swapperino) | ari | 0.2.2 | Swap all the gear or emotes in a Penumbra mod at once |
+| <img src="https://raw.githubusercontent.com/arikirino/Swapperino/main/assets/icon.png" width="40" alt=""> | [Swapperino](https://github.com/arikirino/Swapperino) | ari | 0.3.0 | Swap all the gear or emotes in a Penumbra mod at once |
 <!-- /plugins -->
 
 Downloads come straight from each author. Report problems on the plugin's own page.
