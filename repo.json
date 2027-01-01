@@ -19,9 +19,9 @@
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/elawuh/Murmur",
     "IconUrl": "https://raw.githubusercontent.com/elawuh/Murmur/main/Murmur/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/elawuh/Murmur/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/elawuh/Murmur/releases/latest/download/latest.zip",
-    "DownloadLinkTesting": "https://github.com/elawuh/Murmur/releases/latest/download/latest.zip",
+    "DownloadLinkInstall": "https://github.com/elawuh/Murmur/releases/download/v0.4.5.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/elawuh/Murmur/releases/download/v0.4.5.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/elawuh/Murmur/releases/download/v0.4.5.0/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false
   },
