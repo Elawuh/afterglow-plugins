@@ -18,6 +18,7 @@ https://raw.githubusercontent.com/elawuh/afterglow-plugins/main/repo.json
 | <img src="https://raw.githubusercontent.com/arikirino/CherryPie/master/CherryPie/Media/icon.png" width="40" alt=""> | [Cherry Pie](https://github.com/arikirino/CherryPie) | ari (forked from Tischel's TPie) | 1.10.2 | Radial and grid hotbars for FFXIV |
 |  | [Idle Pocket](https://github.com/Nainaiowo/IdlePocket) | Chocomisu | 2.1.1 | Choose your poses and dances, and give them faces |
 | <img src="https://raw.githubusercontent.com/arikirino/Swapperino/main/assets/icon.png" width="40" alt=""> | [Swapperino](https://github.com/arikirino/Swapperino) | ari | 0.3.1 | Swap all the gear or emotes in a Penumbra mod at once |
+| <img src="https://raw.githubusercontent.com/arikirino/Chat-2.1/main/ChatTwo/images/icon.png" width="40" alt=""> | [Chat 2.1](https://github.com/arikirino/Chat-2.1) | ari (forked from Infi and Anna's Chat 2) | 1.46.0 | Performance-tuned fork of Chat 2 with faster rendering, lower memory use, and one-click import |
 <!-- /plugins -->
 
 Downloads come straight from each author. Report problems on the plugin's own page.
