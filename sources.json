@@ -33,5 +33,10 @@
     "name": "Swapperino",
     "github": "arikirino/Swapperino",
     "list": "https://raw.githubusercontent.com/arikirino/Swapperino/main/repo.json"
+  },
+    {
+    "name": "Chat 2.1",
+    "github": "arikirino/Chat-2.1",
+    "list": "https://raw.githubusercontent.com/arikirino/Chat-2.1/main/repo.json"
   }
 ]
